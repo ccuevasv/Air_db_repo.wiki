@@ -1,1 +1,0 @@
-Compendium() :::: Muestra el compendio de imagenes
