@@ -1,1 +1,1 @@
-isValidForUpdate()  ::: Valida las actualizaciones
+ 
